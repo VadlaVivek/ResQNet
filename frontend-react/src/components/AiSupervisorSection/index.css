@@ -1,0 +1,16 @@
+.rq-sup-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rq-sup-result-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.rq-sup-runs-card {
+  margin-top: 22px;
+}

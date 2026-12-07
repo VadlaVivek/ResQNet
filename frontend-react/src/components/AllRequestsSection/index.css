@@ -1,0 +1,148 @@
+.rq-section-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.rq-cards-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 16px;
+}
+
+.rq-entity-card {
+  background: #ffffff;
+  border: 1px solid #dce6f2;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(9, 37, 77, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.rq-entity-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rq-entity-id {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #526787;
+}
+
+.rq-badge-pair {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.rq-entity-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #102047;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rq-entity-desc {
+  margin: 0;
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.rq-entity-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #526787;
+  padding-top: 8px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.rq-entity-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rq-entity-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.rq-assistance-tag {
+  font-size: 12px;
+  font-weight: 600;
+  color: #073b78;
+  background: #eff6ff;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.rq-empty-state {
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 16px;
+  padding: 42px 24px;
+  text-align: center;
+}
+
+.rq-empty-state h3 {
+  margin: 0 0 8px;
+  color: #102047;
+}
+
+.rq-empty-state p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.rq-modal-body {
+  padding: 22px;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.rq-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.rq-modal-header h3 {
+  margin: 0;
+  color: #102047;
+}
+
+.rq-modal-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.rq-staff-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+}

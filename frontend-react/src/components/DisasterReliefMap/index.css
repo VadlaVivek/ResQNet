@@ -1,0 +1,56 @@
+.rq-map-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.rq-map-toggles {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.rq-map-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #102047;
+  cursor: pointer;
+}
+
+.rq-legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.rq-dot-red {
+  background: #ef4444;
+}
+
+.rq-dot-green {
+  background: #22c55e;
+}
+
+.rq-dot-blue {
+  background: #3b82f6;
+}
+
+.rq-map-frame {
+  border: 1px solid #dce6f2;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(9, 37, 77, 0.08);
+}
+
+.rq-map-note {
+  margin-top: 12px;
+  color: #64748b;
+  font-size: 13.5px;
+}

@@ -1,5 +1,8 @@
 
 from fastapi import FastAPI
+from app.database.database import Base, engine
+from app.models import models
+
 
 from app.api.routes.users import router as users_router
 from app.api.routes.organizations import router as organizations_router
@@ -21,11 +24,17 @@ from app.api.routes.location import router as location_router
 from app.api.routes.supervisor import router as supervisor_router
 from app.api.routes.notifications import router as notifications_router
 
+
+
 app = FastAPI(
     title="ResQNet",
     description="AI-Powered Disaster Relief & Resource Coordination System",
     version="1.0.0"
 )
+@app.on_event("startup")
+def create_database_tables():
+    Base.metadata.create_all(bind=engine)
+    print("Database tables created successfully!")
 
 
 # Existing API routers

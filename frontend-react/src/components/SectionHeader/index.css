@@ -1,0 +1,69 @@
+.rq-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.rq-section-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rq-section-heading {
+  margin: 0;
+  color: #102047;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.rq-section-count {
+  background: #e6f2ff;
+  color: #073b78;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.rq-section-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.rq-sort-by-container {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #dce6f2;
+  border-radius: 9px;
+  padding: 6px 12px;
+}
+
+.rq-sort-by-icon {
+  font-size: 18px;
+  color: #475569;
+  margin-right: 6px;
+}
+
+.rq-sort-by-label {
+  margin: 0 6px 0 0;
+  color: #475569;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.rq-sort-by-select {
+  color: #102047;
+  background-color: transparent;
+  font-size: 13.5px;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}

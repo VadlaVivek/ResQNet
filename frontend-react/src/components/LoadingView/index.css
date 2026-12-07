@@ -1,0 +1,50 @@
+.rq-loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+  width: 100%;
+  gap: 12px;
+}
+
+.rq-three-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.rq-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #0b69ff;
+  animation: rqBounce 1.2s infinite ease-in-out both;
+}
+
+.rq-dot:nth-child(1) {
+  animation-delay: -0.24s;
+}
+
+.rq-dot:nth-child(2) {
+  animation-delay: -0.12s;
+}
+
+@keyframes rqBounce {
+  0%,
+  80%,
+  100% {
+    transform: scale(0.4);
+    opacity: 0.45;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.rq-loader-text {
+  margin: 0;
+  color: #526787;
+  font-size: 14px;
+  font-weight: 500;
+}

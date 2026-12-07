@@ -1,0 +1,71 @@
+.rq-rag-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rq-rag-answer-box {
+  margin-top: 16px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.rq-rag-answer-box h4 {
+  margin: 0 0 8px;
+  color: #073b78;
+}
+
+.rq-rag-answer-box p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.rq-rag-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.rq-source-pill {
+  background: #ffffff;
+  border: 1px solid #93c5fd;
+  color: #1e3a8a;
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.rq-rag-results-list {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rq-rag-results-list h4 {
+  margin: 0;
+  color: #102047;
+}
+
+.rq-rag-chunk-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 13px;
+}
+
+.rq-rag-chunk-card p {
+  margin: 6px 0 0;
+  color: #334155;
+  line-height: 1.5;
+}
+
+.rq-docs-table-card {
+  margin-top: 22px;
+}

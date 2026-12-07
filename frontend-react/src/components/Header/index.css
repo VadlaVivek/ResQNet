@@ -1,0 +1,250 @@
+.rq-navbar {
+  background: linear-gradient(90deg, #073b78 0%, #0b4f9c 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 18px rgba(7, 59, 120, 0.18);
+  position: sticky;
+  top: 0;
+  z-index: 900;
+}
+
+.rq-navbar-inner {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 12px 24px 0;
+}
+
+.rq-navbar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 12px;
+}
+
+.rq-brand-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.rq-brand-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #fb923c;
+}
+
+.rq-brand-name {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.rq-brand-name span {
+  color: #fb923c;
+}
+
+.rq-brand-sub {
+  display: block;
+  font-size: 11px;
+  color: #bfdbfe;
+  font-weight: 500;
+}
+
+.rq-navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rq-user-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+.rq-user-name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.rq-role-pill {
+  font-size: 11px;
+  font-weight: 700;
+  background: #fb923c;
+  color: #09254d;
+  padding: 2px 8px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+
+.rq-icon-btn {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.rq-notif-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+.rq-logout-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  color: #073b78;
+  border: none;
+  border-radius: 9px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rq-logout-btn:hover {
+  background: #eff6ff;
+}
+
+.rq-nav-links-row {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.rq-nav-link {
+  color: #dbeafe;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 8px;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.rq-nav-link:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.rq-nav-link-active {
+  background: #ffffff;
+  color: #073b78;
+}
+
+.rq-notif-modal {
+  padding: 20px;
+}
+
+.rq-notif-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+
+.rq-notif-modal-header h3 {
+  margin: 0;
+  color: #102047;
+}
+
+.rq-notif-list {
+  max-height: 400px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rq-notif-item {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.rq-notif-unread {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.rq-notif-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.rq-notif-msg {
+  margin: 6px 0;
+  font-size: 13.5px;
+  color: #334155;
+}
+
+.rq-notif-meta {
+  font-size: 11.5px;
+  color: #64748b;
+}
+
+.rq-mark-read-btn {
+  border: none;
+  background: #0b69ff;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rq-notif-empty {
+  color: #64748b;
+  text-align: center;
+  padding: 24px 0;
+}
+
+@media (max-width: 768px) {
+  .rq-user-chip {
+    display: none;
+  }
+}

@@ -1,0 +1,165 @@
+.rq-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+  padding: 32px 24px;
+  background: linear-gradient(135deg, #e0f2fe 0%, #f8fafc 55%, #ffedd5 100%);
+}
+
+.rq-login-showcase {
+  max-width: 520px;
+}
+
+.rq-login-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #073b78;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+}
+
+.rq-login-hero-title {
+  margin: 0 0 14px;
+  font-size: 40px;
+  font-weight: 800;
+  color: #09254d;
+  line-height: 1.15;
+}
+
+.rq-login-hero-title span {
+  color: #f97316;
+}
+
+.rq-login-hero-text {
+  margin: 0 0 26px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #334155;
+}
+
+.rq-login-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.rq-highlight-item {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.rq-highlight-item strong {
+  display: block;
+  font-size: 13px;
+  color: #073b78;
+  margin-bottom: 4px;
+}
+
+.rq-highlight-item span {
+  font-size: 12px;
+  color: #475569;
+  line-height: 1.4;
+}
+
+.rq-auth-card {
+  width: 100%;
+  max-width: 460px;
+  background: #ffffff;
+  border: 1px solid #dce6f2;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 18px 42px rgba(9, 37, 77, 0.1);
+}
+
+.rq-auth-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  background: #f1f5f9;
+  padding: 5px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.rq-auth-tab {
+  border: none;
+  background: transparent;
+  padding: 8px 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #475569;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.rq-auth-tab-active {
+  background: #ffffff;
+  color: #073b78;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+.rq-auth-heading {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: #102047;
+}
+
+.rq-auth-sub {
+  margin: 0 0 18px;
+  font-size: 13.5px;
+  color: #64748b;
+}
+
+.rq-auth-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.rq-full-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 12px 18px;
+  margin-top: 6px;
+}
+
+.rq-skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rq-skill-chip {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.rq-skill-chip-active {
+  background: #0b69ff;
+  border-color: #0b69ff;
+  color: #ffffff;
+}
+
+@media (max-width: 960px) {
+  .rq-login-page {
+    flex-direction: column;
+  }
+  .rq-login-highlights {
+    grid-template-columns: 1fr;
+  }
+}

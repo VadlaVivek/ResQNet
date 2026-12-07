@@ -1,0 +1,27 @@
+.rq-json-preview {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  overflow-x: auto;
+  margin: 0 0 14px;
+}
+
+.rq-json-compact {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 11.5px;
+  overflow-x: auto;
+  margin: 0;
+  max-height: 120px;
+}
+
+.rq-alloc-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}

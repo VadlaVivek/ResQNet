@@ -1,0 +1,9 @@
+.rq-resource-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rq-catalog-table-card {
+  margin-top: 24px;
+}

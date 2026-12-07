@@ -1,0 +1,17 @@
+.rq-workflow-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #f1f5f9;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.rq-decision-actions {
+  display: flex;
+  gap: 12px;
+}

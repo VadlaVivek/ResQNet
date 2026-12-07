@@ -1,0 +1,26 @@
+.rq-not-found-container {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+}
+
+.rq-not-found-code {
+  margin: 0;
+  font-size: 72px;
+  font-weight: 800;
+  color: #073b78;
+}
+
+.rq-not-found-title {
+  margin: 8px 0;
+  color: #102047;
+}
+
+.rq-not-found-desc {
+  margin: 0 0 20px;
+  color: #526787;
+}
